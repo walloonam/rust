@@ -1,0 +1,9 @@
+# 모든 target 폴더 무시
+**/target/
+
+# 빌드 결과물
+**/*.exe
+**/*.pdb
+
+# (원하면) VSCode 설정도 무시
+.vscode/
